@@ -1,0 +1,65 @@
+/* បង្ខំឱ្យប្រើ Font Battambang ឬ Khmer OS Battambang ដែលមានស្រាប់ក្នុងម៉ាស៊ីនកុំព្យូទ័រ */
+body, p, span, small, a, div, h1, h2, h3, h4, h5, h6, .card-title, .card-body, .khmer-font {
+    font-family: 'Battambang', 'Khmer OS Battambang', 'Hanuman', sans-serif !important;
+}
+
+/* រចនាប័ទ្ម Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* រចនាប័ទ្ម Navigation Links Hover */
+.nav-hover-item {
+    transition: all 0.3s ease;
+}
+
+.nav-hover-item:hover {
+    transform: translateY(-3px);
+    background-color: #011e3b;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+/* រចនាប័ទ្ម Quick Brand Cards Menu Hover */
+.hover-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 .5rem 1rem rgb(4, 1, 30) !important;
+}
+
+/* រចនាប័ទ្ម Moto Card Hover */
+.moto-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.moto-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0.75rem 1.5rem rgb(6, 0, 28) !important;
+}
+/* រចនាប័ទ្មសម្រាប់ប៊ូតុង Admin Only */
+.admin-btn {
+    background-color: #e10000; 
+    transition: all 0.3s ease;
+}
+.admin-btn:hover {
+    background-color: #930101 !important; 
+    transform: translateY(-3px);
+    color: #ffffff !important;
+    box-shadow: 0 0.5rem 1rem rgb(9, 9, 44); 
+}
+/* រចនាប័ទ្ម Hover សម្រាប់ Navbar Links ក្នុង Admin Dashboard */
+.admin-nav-link {
+    transition: all 0.3s ease-in-out !important;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+.admin-nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
